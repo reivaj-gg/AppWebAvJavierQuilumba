@@ -1,11 +1,52 @@
 <Solution>
+  <Folder Name="/WebAppPolimusicV1_ASP/">
+    <Project Path="webapppolimusicv1_asp/" Type="Website" DisplayName="webapppolimusicv1_asp">
+      <BuildType Project="Debug" />
+      <Build Solution="Debug|*" Project="false" />
+      <Properties Name="WebsiteProperties">
+        <Property Name="Debug.AspNetCompiler.Debug" Value="&quot;True&quot;" />
+        <Property Name="Debug.AspNetCompiler.FixedNames" Value="&quot;false&quot;" />
+        <Property Name="Debug.AspNetCompiler.ForceOverwrite" Value="&quot;true&quot;" />
+        <Property Name="Debug.AspNetCompiler.PhysicalPath" Value="&quot;webapppolimusicv1_asp\&quot;" />
+        <Property Name="Debug.AspNetCompiler.TargetPath" Value="&quot;PrecompiledWeb\localhost_11208\&quot;" />
+        <Property Name="Debug.AspNetCompiler.Updateable" Value="&quot;true&quot;" />
+        <Property Name="Debug.AspNetCompiler.VirtualPath" Value="&quot;/localhost_11208&quot;" />
+        <Property Name="Release.AspNetCompiler.Debug" Value="&quot;False&quot;" />
+        <Property Name="Release.AspNetCompiler.FixedNames" Value="&quot;false&quot;" />
+        <Property Name="Release.AspNetCompiler.ForceOverwrite" Value="&quot;true&quot;" />
+        <Property Name="Release.AspNetCompiler.PhysicalPath" Value="&quot;webapppolimusicv1_asp\&quot;" />
+        <Property Name="Release.AspNetCompiler.TargetPath" Value="&quot;PrecompiledWeb\localhost_11208\&quot;" />
+        <Property Name="Release.AspNetCompiler.Updateable" Value="&quot;true&quot;" />
+        <Property Name="Release.AspNetCompiler.VirtualPath" Value="&quot;/localhost_11208&quot;" />
+        <Property Name="TargetFrameworkMoniker" Value="&quot;.NETFramework,Version%3Dv4.8&quot;" />
+        <Property Name="VWDPort" Value="&quot;11208&quot;" />
+      </Properties>
+    </Project>
+  </Folder>
   <Folder Name="/WebAppPoliMusicV2_ASPX_F2.0/">
-    <Project Path="WebAppPoliMusicV2/WebAppPoliMusicV2.csproj" Id="c648d2fc-fb1b-42a6-9eec-bc5d3bb97ef8" />
+    <Project Path="WebAppPoliMusicV2/WebAppPoliMusicV2.csproj" Id="c648d2fc-fb1b-42a6-9eec-bc5d3bb97ef8">
+      <Build Solution="Debug|*" Project="false" />
+    </Project>
   </Folder>
   <Folder Name="/WebAppPoliMusicV3_ASPX_F4.8_NLAYER/">
-    <Project Path="BLL.PoliMusicV3/BLL.PoliMusicV3.csproj" Id="7d8b4359-403c-4df5-ba4f-e1c4412149e6" />
-    <Project Path="DAL.PoliMusicV3/DAL.PoliMusicV3.csproj" Id="188921c1-40e0-4e5e-b448-82812761304a" />
-    <Project Path="EntityLayer.PoliMusicV3/EntityLayer.PoliMusicV3.csproj" Id="87b764c1-35b0-419d-a28f-f07a8ff5a27e" />
-    <Project Path="WebAppPoliMusicV3/WebAppPoliMusicV3.csproj" Id="0a136f91-3509-4b1d-a988-abb29a04c2b3" />
+    <Project Path="BLL.PoliMusicV3/BLL.PoliMusicV3.csproj" Id="7d8b4359-403c-4df5-ba4f-e1c4412149e6">
+      <Build Solution="Debug|*" Project="false" />
+    </Project>
+    <Project Path="DAL.PoliMusicV3/DAL.PoliMusicV3.csproj" Id="188921c1-40e0-4e5e-b448-82812761304a">
+      <Build Solution="Debug|*" Project="false" />
+    </Project>
+    <Project Path="EntityLayer.PoliMusicV3/EntityLayer.PoliMusicV3.csproj" Id="87b764c1-35b0-419d-a28f-f07a8ff5a27e">
+      <Build Solution="Debug|*" Project="false" />
+    </Project>
+    <Project Path="WebAppPoliMusicV3/WebAppPoliMusicV3.csproj" Id="0a136f91-3509-4b1d-a988-abb29a04c2b3">
+      <Build Solution="Debug|*" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/WebAppPoliMusicV4_ASPX_ASMX_F4.8/">
+    <Project Path="WebAppPoliMusicV4/WebAppPoliMusicV4.csproj" Id="6b07d33e-b737-4332-bb11-f81a3512e3a5">
+      <BuildDependency Project="WebServicePoliMusicV4/WebServicePoliMusicV4.csproj" />
+      <Build Solution="Debug|*" Project="false" />
+    </Project>
+    <Project Path="WebServicePoliMusicV4/WebServicePoliMusicV4.csproj" Id="8c9e060e-64ca-40e1-b7f6-e466723d6507" />
   </Folder>
 </Solution>

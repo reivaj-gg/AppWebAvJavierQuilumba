@@ -83,18 +83,6 @@ body {
     border-radius: 0;
 }
 
-.pm-sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-}
-
 /* ==========================================================================
    Cabecera: titulo + nombre de usuario juntos a la izquierda
    ========================================================================== */
@@ -354,40 +342,6 @@ body {
     gap: 10px;
 }
 
-.pm-search {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    height: 40px;
-    padding: 0 12px;
-    border: 3px solid var(--pm-navy);
-    background: var(--pm-white);
-}
-
-.pm-search:focus-within {
-    box-shadow: 4px 4px 0 var(--pm-blue);
-}
-
-.pm-search-mark {
-    font-weight: 800;
-    color: var(--pm-blue);
-}
-
-.pm-search input {
-    width: 190px;
-    border: 0;
-    outline: 0;
-    background: transparent;
-    color: var(--pm-navy);
-    font-family: var(--pm-font);
-    font-size: 11.5px;
-    font-weight: 600;
-    letter-spacing: .5px;
-    text-transform: uppercase;
-}
-
-.pm-search input::placeholder { color: var(--pm-blue); opacity: .8; }
-
 .pm-pill {
     display: inline-flex;
     align-items: center;
@@ -426,7 +380,6 @@ body {
 }
 
 .pm-refresh:focus-visible,
-.pm-search:focus-within,
 .pm-audio:focus-visible {
     outline: 3px solid var(--pm-blue);
     outline-offset: 2px;
@@ -464,12 +417,6 @@ body {
 }
 
 .pm-grid tbody tr:hover td { background: var(--pm-ice); }
-
-.pm-grid tbody tr.is-playing td { background: var(--pm-sky); }
-
-.pm-grid tbody tr.is-playing td:first-child {
-    box-shadow: inset 8px 0 0 var(--pm-navy);
-}
 
 .pm-col-id     { width: 90px; }
 .pm-col-name   { min-width: 240px; }
@@ -624,7 +571,6 @@ body {
     .pm-identity { padding: 22px 18px; }
     .pm-panel { margin: 18px 12px 0; box-shadow: 4px 4px 0 var(--pm-blue); }
     .pm-title { letter-spacing: -1.5px; }
-    .pm-search input { width: 130px; }
     .pm-grid th.pm-col-plays,
     .pm-grid td.pm-col-plays { display: none; }
     .pm-foot { margin: 18px 12px 0; }

@@ -63,12 +63,6 @@
                 </div>
 
                 <div class="pm-tools">
-                    <label class="pm-search">
-                        <span class="pm-sr-only">Filtrar canciones por nombre</span>
-                        <span class="pm-search-mark" aria-hidden="true">/</span>
-                        <input type="search" id="pmSearch" placeholder="FILTRAR POR NOMBRE..." autocomplete="off" />
-                    </label>
-
                     <asp:Label ID="lblSongCount" runat="server" CssClass="pm-pill"></asp:Label>
 
                     <asp:Button ID="btnRefresh" runat="server" CssClass="pm-refresh"
@@ -140,44 +134,5 @@
         </p>
 
     </div>
-
-    <script type="text/javascript">
-        (function () {
-            var grid = document.querySelector('.pm-grid');
-            if (!grid) { return; }
-
-            function allRows() {
-                return grid.querySelectorAll('tbody tr');
-            }
-
-            /* Filtro rapido por nombre, sin postback */
-            var search = document.getElementById('pmSearch');
-            if (search) {
-                search.addEventListener('input', function () {
-                    var q = this.value.trim().toLowerCase();
-                    Array.prototype.forEach.call(allRows(), function (tr) {
-                        tr.style.display = (q === '' || tr.textContent.toLowerCase().indexOf(q) !== -1)
-                            ? '' : 'none';
-                    });
-                });
-            }
-
-            /* Solo una pista suena a la vez y se resalta su fila */
-            grid.addEventListener('play', function (e) {
-                if (!e.target || e.target.tagName !== 'AUDIO') { return; }
-
-                Array.prototype.forEach.call(grid.querySelectorAll('audio'), function (a) {
-                    if (a !== e.target) { a.pause(); }
-                });
-                Array.prototype.forEach.call(allRows(), function (tr) {
-                    tr.className = tr.className.replace(/\bis-playing\b/g, '').trim();
-                });
-
-                var row = e.target;
-                while (row && row.tagName !== 'TR') { row = row.parentNode; }
-                if (row && row.tagName === 'TR') { row.className += ' is-playing'; }
-            }, true);
-        })();
-    </script>
 
 </asp:Content>
