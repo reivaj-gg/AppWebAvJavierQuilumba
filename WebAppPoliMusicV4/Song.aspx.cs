@@ -1,10 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Data;
 using System.Linq;
+using System.Net.Http;
 using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
+using Newtonsoft.Json;
+using WebAppPoliMusicV4.Models;
 
 namespace WebAppPoliMusicV4
 {
@@ -16,8 +20,42 @@ namespace WebAppPoliMusicV4
             {
                 BindData();
                 BindDataSet();
+                LoadSongsRestXml();
             }
         }
+
+        /// <summary>
+        /// Consume la WebAPI REST + XML (proyecto WebApiPoliMusicRestXMLV4)
+        /// usando HttpClient. La URL del endpoint se lee de la variable
+        /// ApiSongUrl definida en el appSettings del Web.config.
+        /// El atributo Async="true" de la pagina permite que el Page_Load
+        /// espere a que termine esta operacion asincrona antes de renderizar.
+        /// </summary>
+        private async void LoadSongsRestXml()
+        {
+            string apiSongUrl = ConfigurationManager.AppSettings["ApiSongUrl"].ToString();
+
+            using (HttpClient client = new HttpClient())
+            {
+                try
+                {
+                    HttpResponseMessage response = await client.GetAsync(apiSongUrl);
+                    response.EnsureSuccessStatusCode();
+
+                    string json = await response.Content.ReadAsStringAsync();
+                    var songs = JsonConvert.DeserializeObject<List<SongModel>>(json);
+
+                    gridViewSongRestXml.DataSource = songs;
+                    gridViewSongRestXml.DataBind();
+                }
+                catch (Exception ex)
+                {
+                    // Log or handle error
+                    Response.Write("<script>alert('Error: " + ex.Message + "');</script>");
+                }
+            }
+        }
+
         private void BindData()
         {
             ServiceReferenceSong.Song[] songs = new ServiceReferenceSong.WebServiceSongSoapClient().Read();

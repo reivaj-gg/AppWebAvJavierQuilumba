@@ -1,0 +1,29 @@
+﻿<main>
+    <section class="row" aria-labelledby="aspnetTitle">
+        <h1 id="aspnetTitle">PoliMusic - Javier Quilumba</h1>
+        <p class="lead">Web API REST + XML (.NET Framework 4.8) para la gestion de canciones de PoliMusic.</p>
+        <p><a href="~/Help" class="btn btn-primary btn-md">Ver documentacion API &raquo;</a></p>
+    </section>
+    <div class="row">
+        <section class="col-md-4" aria-labelledby="gettingStartedTitle">
+            <h2 id="gettingStartedTitle">Recurso Song</h2>
+            <p>CRUD completo sobre la tabla TBL_SONG usando el modelo <code>Song</code>, el repositorio
+            <code>SongRepository</code> (SQL ad-hoc con SqlCommand) y el controlador <code>SongController</code>.</p>
+        </section>
+        <section class="col-md-4" aria-labelledby="librariesTitle">
+            <h2 id="librariesTitle">Endpoints</h2>
+            <p>
+                GET /api/song<br />
+                GET /api/song/{id}<br />
+                POST /api/song<br />
+                PUT /api/song/{id}<br />
+                DELETE /api/song/{id}
+            </p>
+        </section>
+        <section class="col-md-4" aria-labelledby="hostingTitle">
+            <h2 id="hostingTitle">Formato</h2>
+            <p>El servicio responde XML por defecto al invocarlo desde el navegador y JSON cuando el
+            cliente lo solicita con la cabecera <code>Accept: application/json</code>.</p>
+        </section>
+    </div>
+</main>
